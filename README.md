@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nir Goldis</h1>
-<h3 align="center">ML · DL · RL | MCP · Automation · Agentic-AI</h3>
+<h3 align="center">ML · DL · RL | AI enthusiast · Automation · Agentic-AI</h3>
 
 - 🔭 **I design and build intelligent, autonomous systems using ML, DL, and RL. Focused on MCP-based architectures, automation pipelines, and Agentic AI that translate complex problems into scalable solutions.**
 
